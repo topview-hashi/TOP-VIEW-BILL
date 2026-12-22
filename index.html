@@ -157,6 +157,14 @@
       border-color: #c7d2fe;
       color: #1e1b4b;
     }
+
+    /* Pin Terms & Notes on the left directly above the footer line */
+    .a4-sheet {
+      position: relative;
+    }
+    #prevNotesWrapper {
+      text-align: left;
+    }
   </style>
   <style id="dynamicPrintPageStyle">
     @media print {
@@ -1762,15 +1770,18 @@
             <p id="prevRcpRoundNote" class="hidden text-[10px] text-gray-600 text-right mt-1"></p>
           </div>
 
-          <!-- Remarks / Terms -->
-          <div id="prevNotesWrapper" class="mt-3 text-[10px] text-gray-800">
+        </div>
+
+        <!-- BOTTOM AREA: Terms & Notes (left, above footer line) + SIGNATURE FOOTER -->
+        <div class="mt-auto pt-4">
+          <!-- Remarks / Terms (Left-aligned directly above footer line) -->
+          <div id="prevNotesWrapper" class="mb-2 text-left text-[10px] text-gray-800">
             <p id="prevNotesHeading" class="font-bold text-gray-900 uppercase tracking-wider text-[9.5px] mb-0.5">Terms & Notes</p>
             <div id="prevNotesText" class="whitespace-pre-line leading-snug text-gray-800"></div>
           </div>
-        </div>
 
-        <!-- BOTTOM SIGNATURE FOOTER -->
-        <div class="pt-4 mt-3 border-t border-gray-300 flex items-end justify-between text-[11px]">
+          <!-- BOTTOM SIGNATURE FOOTER -->
+          <div class="pt-3 border-t border-gray-300 flex items-end justify-between text-[11px]">
           <div class="text-gray-600">
             <p>Thank you for choosing <span id="prevFooterCompanyName1" class="font-bold text-gray-900">TOP VIEW BUILDERS</span>.</p>
           </div>
